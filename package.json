@@ -1,0 +1,15 @@
+{
+  "name": "groq-api-client",
+  "version": "1.0.0",
+  "description": "JavaScript client for Groq AI API",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "chat": "node chat.js",
+    "examples": "node examples.js"
+  },
+  "dependencies": {
+    "groq-sdk": "^0.7.0"
+  }
+}
